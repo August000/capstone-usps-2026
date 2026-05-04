@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Python virtual environments and test caches
+.venv/
+.pytest_cache/
+
+# STM32CubeIDE / embedded build outputs
+STM32/**/Debug/
+STM32/**/Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+.claude
